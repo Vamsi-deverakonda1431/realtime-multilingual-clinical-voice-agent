@@ -1,0 +1,6 @@
+stage,latency_ms
+stt,120
+reasoning,140
+tool_call,45
+tts,95
+total,400
